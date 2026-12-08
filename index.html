@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Roseman Class 2029 Study Quizzes</title>
+<!-- Home-screen / tab icon. The PNGs and site.webmanifest live beside this file
+     in the repo root; the 32px favicon is inlined so the tab icon works even
+     before those files are uploaded. -->
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#86264c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Roseman Quizzes">
+<meta name="application-name" content="Roseman Quizzes">
 <style>
 :root{
   --navy:#0b2440; --navy2:#123a63; --steel:#1d6fa5; --ink:#16212c; --muted:#5d6b7a;
@@ -15,6 +27,10 @@ body{margin:0;background:var(--bg);color:var(--ink);
   font-size:15px;line-height:1.5;-webkit-text-size-adjust:100%;}
 header{background:linear-gradient(135deg,var(--navy),var(--navy2) 65%,#134a7d);color:#fff;
   padding:24px 20px 28px;box-shadow:0 2px 10px rgba(0,0,0,.15);}
+/* Added to the home screen the page runs without browser chrome, so the status
+   bar sits on top of the header unless the notch inset is padded for. The
+   fallback keeps the normal 24px in a browser tab, where the inset is 0. */
+header{padding-top:calc(24px + env(safe-area-inset-top, 0px));}
 header .inner{max-width:900px;margin:auto;}
 header .subtitle{margin:0;color:#bcd8ee;font-size:12.5px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;}
 header h1{margin:5px 0 0;font-size:27px;letter-spacing:.2px;}
